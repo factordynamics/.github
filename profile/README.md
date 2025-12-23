@@ -1,3 +1,3 @@
 #### Factor Dynamics
 
-A search for the optimal factor set.
+Building foundational factor tooling, mostly in rust.
